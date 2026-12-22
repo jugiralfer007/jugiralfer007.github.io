@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy短视频_短视频创作平台_短视频内容运营</title>
+<meta name="description" content="yy短视频是面向创作者的短视频创作与内容运营平台，提供选题策划、拍摄剪辑、流量分发、粉丝运营与数据复盘全流程工具，助力品牌与个人打造高质量短视频内容。">
+<meta name="keywords" content="yy短视频,短视频创作平台,短视频内容运营,短视频制作工具">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="yy短视频_短视频创作平台_短视频内容运营">
+<meta property="og:description" content="yy短视频聚焦短视频创作与内容运营，覆盖选题、拍摄、剪辑、分发、复盘全链路。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yyshortvideo.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#1249a8;
+  --brand-soft:#e8f0fe;
+  --accent:#ff6b3d;
+  --accent-soft:#fff1eb;
+  --ink:#16202e;
+  --ink-2:#3d4a5c;
+  --ink-3:#6b7889;
+  --line:#e2e8f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,32,46,.08);
+  --shadow-hover:0 14px 38px rgba(22,32,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5%}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1.1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.4px;
+  color:var(--ink);text-decoration:none;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#49a0ff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.5rem .85rem;
+  font-size:.9rem;
+}
+.site-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.site-nav a[aria-current="true"]{color:var(--brand-deep);background:var(--brand-soft)}
+
+/* Hero */
+.hero{
+  background:radial-gradient(circle at 82% 12%,rgba(31,111,235,.18),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(255,107,61,.14),transparent 50%),
+             #0e1a2b;
+  color:#fff;padding:4.6rem 0 4.2rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+  color:#cfe0ff;margin-bottom:1.1rem;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;
+  letter-spacing:.4px;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.12rem);color:#c4d2e6;max-width:52ch;margin:0 0 1.7rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.35)}
+.btn-primary:hover{background:#1a5fd0;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.5rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#9fb2ca}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 26px 60px rgba(0,0,0,.45);position:relative;
+}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;font-size:.83rem;
+  background:linear-gradient(to top,rgba(8,16,28,.92),transparent);color:#dbe6f5;
+}
+
+/* Sections */
+section{padding:4.2rem 0}
+.section-head{max-width:64ch;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.3;margin:.1rem 0 .8rem}
+h3{font-size:1.12rem;margin:0 0 .55rem;line-height:1.45}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* Intro split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split h2{margin-top:0}
+.split p{color:var(--ink-2)}
+.pill-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+.pill-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;font-size:.95rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.pill-list li:hover{border-color:#c3d6f7;box-shadow:0 6px 18px rgba(31,111,235,.1)}
+.tick{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* Feature cards */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d6f7}
+.card-thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 1rem;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.2rem .62rem;
+  border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.6rem;
+}
+.tag.accent{background:var(--accent-soft);color:#c8410f}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-3)}
+.like-btn{
+  background:var(--brand-soft);border:1px solid transparent;border-radius:999px;
+  color:var(--brand-deep);font-weight:700;font-size:.84rem;padding:.34rem .8rem;
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.like-btn:hover{transform:translateY(-2px)}
+.like-btn.liked{background:var(--accent);color:#fff}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;margin-bottom:1.6rem;
+}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--ink-2)}
+.filter-bar input[type="search"]{
+  flex:1;min-width:190px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.94rem;background:#fbfcfe;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);font-weight:600;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:#b9cff2;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{display:none;color:var(--ink-3);font-size:.95rem;padding:1rem 0}
+.empty-note.show{display:block}
+
+/* Model / episode list */
+.episode-list{display:grid;gap:1rem}
+.episode{
+  display:grid;grid-template-columns:150px 1fr auto;gap:1.15rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;transition:box-shadow .2s ease,border-color .2s ease;
+}
+.episode:hover{box-shadow:var(--shadow-hover);border-color:#c3d6f7}
+.episode-thumb{border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.episode-thumb img{width:100%;height:100%;object-fit:cover}
+.episode-info h3{margin:0 0 .25rem;font-size:1.02rem}
+.episode-info p{margin:0;color:var(--ink-2);font-size:.92rem}
+.episode-meta{font-size:.82rem;color:var(--ink-3);margin-top:.4rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .85rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);white-space:nowrap;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.save-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.save-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:900px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-btn:hover{color:var(--brand-deep)}
+.faq-plus{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  transition:transform .22s ease,background .22s ease,color .22s ease;
+}
+.faq-btn[aria-expanded="true"] .faq-plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-panel{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-panel.open{max-height:520px;padding-bottom:1.1rem}
+
+/* Convert band */
+.cta-band{
+  background:linear-gradient(135deg,#12305f,#1f6feb);
+  color:#fff;border-radius:22px;padding:2.4rem 6%;text-align:center;
+  box-shadow:0 18px 44px rgba(18,48,95,.28);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#d3e1f7;max-width:60ch;margin:0 auto 1.5rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eaf1ff}
+
+/* Footer */
+.site-footer{
+  background:#0e1a2b;color:#c2d0e2;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#9fb4cd}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#93a8c1;max-width:44ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8298b1;
+}
+
+/* Floating utilities */
+.to-top{
+  position:fixed;right:20px;bottom:22px;z-index:140;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,visibility .25s ease,background .2s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.9rem;z-index:200;opacity:0;visibility:hidden;
+  transition:opacity .25s ease,transform .25s ease,visibility .25s ease;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 30px rgba(22,32,46,.1);padding:.6rem 5% 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .8rem}
+  section{padding:3rem 0}
+  .hero{padding:3.2rem 0 3rem}
+  .hero-stats{grid-template-columns:1fr;gap:.9rem;text-align:left}
+  .hero-stats strong{font-size:1.3rem}
+  .episode{grid-template-columns:110px 1fr;gap:.9rem}
+  .episode-meta{grid-column:1/-1}
+  .save-btn{grid-column:1/-1;justify-self:start}
+  .cta-band{padding:2rem 6%;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yyshortvideo.example/#website",
+      "name":"yy短视频",
+      "url":"https://www.yyshortvideo.example/",
+      "description":"yy短视频是面向创作者的短视频创作与内容运营平台，覆盖选题策划、拍摄剪辑、流量分发、粉丝运营与数据复盘全流程。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yyshortvideo.example/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yyshortvideo.example/#organization",
+      "name":"yy短视频",
+      "url":"https://www.yyshortvideo.example/",
+      "description":"yy短视频品牌官方网站，介绍短视频创作平台、短视频内容运营方法与短视频制作工具。",
+      "sameAs":["https://www.yyshortvideo.example/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"yy短视频适合哪些类型的创作者？",
+          "acceptedAnswer":{"@type":"Answer","text":"yy短视频覆盖生活方式、知识科普、商业带货、本地生活与品牌宣传等方向，无论个人创作者还是团队，都可以通过选题库、拍摄脚本、剪辑模板与数据看板完成内容生产闭环。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何提升短视频的完播率与互动率？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议在前三秒给出明确信息点，中段控制节奏与信息密度，结尾设置自然互动引导；同时结合yy短视频的分发诊断与数据复盘模块，持续优化标题、封面与内容结构。"}
+        },
+        {
+          "@type":"Question",
+          "name":"yy短视频的短视频制作工具支持脚本协作吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"支持。团队成员可以在同一份脚本中标注镜头、字幕与配乐方案，修改记录可追溯，便于导演、出镜与剪辑岗协同推进。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="yy短视频 首页">
+      <span class="logo-mark" aria-hidden="true">YY</span>
+      <span>yy短视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#platform">平台概览</a></li>
+        <li><a href="#workflow">创作流程</a></li>
+        <li><a href="#works">内容作品</a></li>
+        <li><a href="#operation">运营专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>短视频创作与内容运营平台</span>
+        <h1>yy短视频：让每一条短视频都值得被看见</h1>
+        <p class="lead">yy短视频专注短视频创作平台能力建设，把选题策划、脚本分镜、拍摄剪辑、流量分发、粉丝运营与数据复盘放进同一套工作流。创作者不必在多个工具之间来回切换，一个人也能完成从灵感记录到成片发布的完整过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览内容作品</a>
+          <a class="btn btn-ghost" href="#platform">了解平台能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>入驻创作团队</span></div>
+          <div><strong>36.5亿</strong><span>月度内容播放量</span></div>
+          <div><strong>96.7%</strong><span>用户内容满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="创作团队在摄影棚内架设补光灯与相机，进行yy短视频拍摄准备" width="900" height="600" loading="eager">
+        <figcaption>yy短视频拍摄现场：从灯光、机位到收音，每个环节都可提前在脚本中标注。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="platform">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">平台概览</span>
+        <h2>一套围绕短视频创作平台的工作方法与工具组合</h2>
+        <p>很多创作者并不缺创意，缺的是把创意稳定落地的机制。yy短视频把短视频制作工具拆解成可复用的模块：选题库沉淀灵感与热点，脚本页明确镜头与节奏，素材库统一管理画面与配乐，数据看板用量化指标还原内容表现。这样的组合让短视频内容运营从依赖感觉，变成可以复制、可以复盘、可以迭代的日常流程。</p>
+        <p>平台同时兼顾品牌表达。无论是介绍一款新品，还是讲述一个地方故事，都可以在模板中找到适合的叙事结构，再由创作者补充属于自己的细节与语气，避免千篇一律的模板腔调。</p>
+        <ul class="pill-list">
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>选题库与热点雷达：</strong>按行业、地域与人群整理可拍题目，标注热度变化与适配场景。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>脚本与分镜协作：</strong>镜头、字幕、配乐与时长同屏标注，修改记录清晰可查。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>分发与复盘看板：</strong>展示完播率、互动率与涨粉曲线，给出可执行的优化建议。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="创作者在笔记本电脑前查看yy短视频数据看板与剪辑时间线" width="800" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作流程</span>
+        <h2>从选题到发布，六个环节构成稳定产能</h2>
+        <p>短视频内容运营的难点不在单条视频，而在持续产出。以下六个环节是yy短视频平台建议的标准路径，创作者可依据账号定位灵活调整顺序与投入比重。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="创作者在笔记本上整理yy短视频选题清单与拍摄备忘" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节一</span>
+            <h3>选题与人群定位</h3>
+            <p>先确定内容服务的人群与场景，再筛选题目。选题库会提示同题材近期表现，帮助判断一个想法是短期热点还是长期需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=700&q=70" alt="团队围坐讨论yy短视频脚本分镜与拍摄顺序" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节二</span>
+            <h3>脚本与分镜设计</h3>
+            <p>把三秒钩子、核心信息与互动引导写进分镜，标注景别、机位与字幕位置，拍摄现场按表执行，减少无效补拍。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=700&q=70" alt="摄像机与收音设备对准短视频拍摄主体，画面光线柔和" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节三</span>
+            <h3>拍摄与素材归档</h3>
+            <p>使用清单式拍摄管理，逐条勾选镜头。素材拍完即按项目归档，命名规范统一，后期检索不再依赖记忆。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="剪辑师在yy短视频剪辑工作台调整字幕与转场节奏" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节四</span>
+            <h3>剪辑与节奏打磨</h3>
+            <p>字幕先行、节奏随后。以信息密度控制时长，删除重复表述，把最有力的画面放在观众最容易流失的位置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="创作者在手机上预览短视频封面与标题排版" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节五</span>
+            <h3>封面标题与分发</h3>
+            <p>封面突出单一信息点，标题给出明确收益。分发时段结合目标人群作息安排，同一内容可按平台特性微调表述。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="屏幕上展示yy短视频内容数据分析图表与曲线" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">环节六</span>
+            <h3>数据复盘与迭代</h3>
+            <p>看三秒留存、完播与互动三个关键点，定位流失位置。复盘中形成的结论回到选题库，成为下一轮创作的输入。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容作品</span>
+        <h2>优秀短视频作品与选题方向</h2>
+        <p>下方为yy短视频平台近期推荐的短视频作品方向，可按分类筛选，也可直接搜索关键词。点击点赞可以记录你的偏好，帮助推荐更贴近兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">搜索作品</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：剪辑、品牌、本地生活" aria-label="搜索短视频作品">
+        <ul class="chips" role="group" aria-label="作品分类筛选">
+          <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-cat="life" aria-pressed="false">生活方式</button></li>
+          <li><button class="chip" data-cat="know" aria-pressed="false">知识科普</button></li>
+          <li><button class="chip" data-cat="brand" aria-pressed="false">品牌传播</button></li>
+          <li><button class="chip" data-cat="local" aria-pressed="false">本地生活</button></li>
+        </ul>
+      </div>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-cat="life" data-keywords="生活方式 城市 日常 拍摄 剪辑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="创作者在秋日树林里拍摄生活方式短视频的自然光影画面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>城市清晨的十分钟记录</h3>
+            <p>用固定机位与移动跟拍交替呈现通勤路上的细节，节奏依靠环境音与短字幕推进，适合作为生活方式账号的日常更新模板。</p>
+            <div class="card-foot">
+              <span>播放 128.4万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 3,214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="know" data-keywords="知识科普 讲解 信息 剪辑 脚本">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="讲解者在白板前录制知识科普类短视频内容" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag accent">知识科普</span>
+            <h3>三分钟讲清一个新概念</h3>
+            <p>开头用一个反常识提问抓住注意力，中段用类比与动画辅助理解，结尾给出一个可立即执行的小建议，结构清晰、信息密度适中。</p>
+            <div class="card-foot">
+              <span>播放 96.2万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 2,806</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="品牌 传播 新品 广告 拍摄">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="品牌门店内的产品陈列与灯光布置，用于品牌短视频拍摄" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">品牌传播</span>
+            <h3>新品发布的一镜到底</h3>
+            <p>以连续运镜串起产品外观、材质与使用场景，减少切镜带来的信息断裂。适合品牌账号在发布会前做预热传播。</p>
+            <div class="card-foot">
+              <span>播放 74.8万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 1,952</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local" data-keywords="本地生活 探店 美食 城市 运营">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="城市街角小店的温馨用餐环境，适合本地生活探店短视频" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag accent">本地生活</span>
+            <h3>街角小店的一分钟探店</h3>
+            <p>按环境、招牌、口味、价格四个层次介绍，用真实反应替代夸张形容，帮助观众快速判断是否值得专程前往。</p>
+            <div class="card-foot">
+              <span>播放 112.6万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 2,540</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="生活方式 手作 慢节奏 拍摄 短视频">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="手作者在工作台前制作工艺品的近景画面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>手作过程的时间折叠</h3>
+            <p>用延时与特写组合压缩制作时长，保留关键细节与手感声音，让观众在短时间内获得完整的完成感。</p>
+            <div class="card-foot">
+              <span>播放 58.3万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 1,438</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="know" data-keywords="知识科普 数据 运营 复盘 分析">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=70" alt="运营人员在会议桌前分析短视频数据复盘资料" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag accent">知识科普</span>
+            <h3>解读短视频数据背后的三个信号</h3>
+            <p>把完播率、互动率与粉丝增量放在同一时间轴上观察，区分内容问题与分发问题，避免把所有波动都归因于标题。</p>
+            <div class="card-foot">
+              <span>播放 41.9万</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">赞 1,126</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="operation">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">运营专栏</span>
+        <h2>短视频内容运营与制作工具实践</h2>
+        <p>以下内容按期更新，围绕选题方法、剪辑技巧与账号运营展开，可按需收藏，后续可在个人清单中继续查看。</p>
+      </div>
+
+      <div class="episode-list">
+        <article class="episode" data-title="三秒钩子" data-desc="开头信息密度">
+          <div class="episode-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=70" alt="创作者在屏幕前调整短视频开头三秒的画面与字幕" width="500" height="375" loading="lazy">
+          </div>
+          <div class="episode-info">
+            <h3>三秒钩子：开头信息密度决定留存</h3>
+            <p>观众在开头的判断极快。直接给出结论、问题或画面冲突，比铺垫式开场更容易留住人。yy短视频的分发诊断会标出前段流失位置，帮助创作者定位需要重做的镜头。</p>
+            <div class="episode-meta"><span>阅读 8,240</span><span>2026-11-28</span><span>短视频创作平台</span></div>
+          </div>
+          <button class="save-btn" data-save="0" aria-pressed="false">收藏</button>
+        </article>
+
+        <article class="episode" data-title="字幕先行" data-desc="剪辑顺序">
+          <div class="episode-thumb">
+            <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=500&q=70" alt="剪辑软件时间线上排列的字幕轨道与音频波形" width="500" height="375" loading="lazy">
+          </div>
+          <div class="episode-info">
+            <h3>字幕先行：用文字骨架整理剪辑顺序</h3>
+            <p>先把全部口播内容整理成文字，再决定删改与顺序，剪辑效率会明显提高。字幕同时承担静音观看场景的传播任务，值得单独打磨标点与断句。</p>
+            <div class="episode-meta"><span>阅读 6,517</span><span>2026-11-21</span><span>短视频制作工具</span></div>
+          </div>
+          <button class="save-btn" data-save="0" aria-pressed="false">收藏</button>
+        </article>
+
+        <article class="episode" data-title="封面标题" data-desc="点击率">
+          <div class="episode-thumb">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=500&q=70" alt="设计师在屏幕前调整短视频封面构图与标题字体" width="500" height="375" loading="lazy">
+          </div>
+          <div class="episode-info">
+            <h3>封面与标题：为点击率做减法</h3>
+            <p>封面只保留一个视觉焦点，标题只讲一个收益点。两者不要重复同一句话，而应一者负责吸引，一者负责解释，形成互补关系。</p>
+            <div class="episode-meta"><span>阅读 5,932</span><span>2026-11-14</span><span>短视频内容运营</span></div>
+          </div>
+          <button class="save-btn" data-save="0" aria-pressed="false">收藏</button>
+        </article>
+
+        <article class="episode" data-title="评论运营" data-desc="粉丝互动">
+          <div class="episode-thumb">
+            <img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=500&q=70" alt="运营人员在手机端回复短视频评论区留言" width="500" height="375" loading="lazy">
+          </div>
+          <div class="episode-info">
+            <h3>评论区是第二条内容线</h3>
+            <p>把高频提问整理成下一条视频的选题，把优质留言做成回复型内容。互动不只是拉高数据，更是持续获取观众需求的低成本渠道。</p>
+            <div class="episode-meta"><span>阅读 4,768</span><span>2026-11-06</span><span>短视频创作平台</span></div>
+          </div>
+          <button class="save-btn" data-save="0" aria-pressed="false">收藏</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于yy短视频的常见疑问</h2>
+        <p>点击问题标题即可展开查看说明，如需进一步沟通，可通过页面底部的方式联系团队。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">yy短视频适合哪些类型的创作者？<span class="faq-plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel">yy短视频覆盖生活方式、知识科普、商业带货、本地生活与品牌宣传等方向。个人创作者可以用轻量模板快速开拍，团队则可以借助脚本协作与素材归档功能完成分工，两端的创作需求都能在同一平台里得到满足。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">如何提升短视频的完播率与互动率？<span class="faq-plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel">建议在前三秒给出明确信息点，中段控制节奏与信息密度，结尾设置自然的互动引导。发布后结合yy短视频的分发诊断与数据复盘模块，对比不同版本的开头与标题表现，逐步形成适合自己账号的稳定结构。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">yy短视频的制作工具支持团队脚本协作吗？<span class="faq-plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel">支持。团队成员可以在同一份脚本中标注镜头、字幕与配乐方案，修改记录可追溯，便于导演、出镜人与剪辑岗按同一份文档推进，减少沟通往返。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">作品发布后还能修改标题和封面吗？<span class="faq-plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel">可以在平台允许的范围内调整。需要提醒的是，频繁改动会干扰数据判断，建议在同一时间窗口内做一次调整，并记录修改前后数据，便于复盘时区分内容因素与运营因素。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>开始你的下一条短视频创作</h2>
+        <p>注册yy短视频创作者账号，获取选题库、脚本模板与数据看板权限。你也可以先浏览作品与运营专栏，再决定从哪一类内容开始。</p>
+        <a class="btn btn-primary" href="#top">返回页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>yy短视频</h3>
+        <p>yy短视频是面向创作者的短视频创作平台与内容运营工具，围绕选题、拍摄、剪辑、分发与复盘，提供可持续使用的短视频制作工具与内容方法论。</p>
+      </div>
+      <div>
+        <h3>平台能力</h3>
+        <ul>
+          <li><a href="#platform">选题库与拍摄脚本</a></li>
+          <li><a href="#workflow">剪辑与节奏管理</a></li>
+          <li><a href="#operation">分发与数据复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#works">短视频作品</a></li>
+          <li><a href="#operation">运营专栏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="mailto:hello@yyshortvideo.example">hello@yyshortvideo.example</a></li>
+          <li><a href="#contact">合作与咨询</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yy短视频 版权所有</span>
+      <span>短视频创作平台 · 短视频内容运营 · 短视频制作工具</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞计数变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = '赞 ' + (base + (liked ? 1 : 0)).toLocaleString('en-US');
+      showToast(liked ? '已点赞，感谢你的喜爱' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      kw = kw.toLowerCase();
+      var catOk = activeCat === 'all' || cat === activeCat;
+      var qOk = q === '' || kw.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 页面滚动：回到顶部按钮 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    if(current){
+      navLinks.forEach(function(a){
+        var target = current.id;
+        if(a.getAttribute('href') === '#' + target){
+          a.setAttribute('aria-current','true');
+        }else{
+          a.removeAttribute('aria-current');
+        }
+      });
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
