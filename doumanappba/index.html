@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖漫app官方网站_短剧漫画在线观看_抖漫官方下载入口</title>
+<meta name="description" content="抖漫app官方网站，提供抖漫官方下载入口，精选热门短剧与竖屏漫画，一键追更、离线缓存、高清播放，畅享随时随地沉浸式观漫体验。">
+<meta name="keywords" content="抖漫app,抖漫app官方网站,抖漫下载,短剧漫画,在线看漫">
+<link rel="canonical" href="https://www.douman-app.example/">
+<meta property="og:title" content="抖漫app官方网站_短剧漫画在线观看_抖漫官方下载入口">
+<meta property="og:description" content="抖漫app官方网站，短剧漫画在线观看与官方下载入口，追更、缓存、高清播放一站式体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4ee6;
+  --brand-2:#8b7bff;
+  --brand-deep:#2c2566;
+  --accent:#ff6f91;
+  --ink:#1d1c2b;
+  --ink-2:#4b4a60;
+  --line:#e2e2ee;
+  --bg:#f6f6fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(44,37,102,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,246,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,78,230,.35);
+}
+.logo span{color:var(--brand-deep)}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eceaff;color:var(--brand-deep);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 3px rgba(91,78,230,.28)}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.2rem;line-height:1;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;border:none;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(91,78,230,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(91,78,230,.42)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.btn:focus-visible{outline:3px solid rgba(91,78,230,.35);outline-offset:2px}
+.btn:active{transform:scale(.97)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 82% -10%,rgba(255,111,145,.22),transparent 60%),
+    radial-gradient(900px 520px at 8% 10%,rgba(91,78,230,.20),transparent 62%),
+    linear-gradient(180deg,#fbfbff,#f0efff);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.tag{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid #dcd8ff;
+  color:var(--brand);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(91,78,230,.12);
+}
+.hero h1{
+  font-size:clamp(1.85rem,1.1rem + 2.6vw,3rem);
+  line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.1rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem;color:var(--ink-2);font-size:.88rem}
+.hero-meta strong{color:var(--brand-deep);display:block;font-size:1.2rem}
+.phone{
+  background:linear-gradient(150deg,#2c2566,#4a3dd1 55%,#8b7bff);
+  border-radius:34px;padding:1.1rem;box-shadow:0 26px 62px rgba(44,37,102,.32);
+  transform:rotate(-1.6deg);transition:transform .5s;
+}
+.phone:hover{transform:rotate(0) translateY(-6px)}
+.phone-screen{background:#fff;border-radius:26px;overflow:hidden}
+.phone-top{display:flex;justify-content:space-between;align-items:center;padding:.7rem .9rem;font-size:.78rem;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.phone-top b{color:var(--brand)}
+.phone-list{display:grid;gap:.5rem;padding:.8rem}
+.phone-row{display:grid;grid-template-columns:64px 1fr;gap:.6rem;align-items:center;
+  padding:.4rem;border-radius:12px;transition:background .2s}
+.phone-row:hover{background:#f3f2ff}
+.phone-row img{border-radius:10px;aspect-ratio:3/4;object-fit:cover;width:64px}
+.phone-row h4{margin:0;font-size:.9rem}
+.phone-row span{font-size:.74rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,.95rem + 1.6vw,2.1rem);margin:.35rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc9ff}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#f0eeff;color:var(--brand);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.05rem;margin:0 0 .4rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,78,230,.28)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  padding:.55rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink);min-width:180px;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,78,230,.15)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc9ff}
+.card-media{position:relative;background:#eceaff;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(44,37,102,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff0f4;border-color:var(--accent);color:#e2446e}
+.fav-btn.saved{background:#f0eeff;border-color:var(--brand);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#ded9ff;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Split panel */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#cfc9ff;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink-2);font-size:.93rem;margin:.7rem 0 0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2c2566,#5b4ee6 60%,#8b7bff);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 24px 50px rgba(44,37,102,.30);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.4rem,1rem + 1.4vw,2rem);line-height:1.3}
+.cta p{margin:0;color:rgba(255,255,255,.86)}
+.cta .cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.copy-row{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1rem}
+.copy-row code{display:block;font-size:.86rem;word-break:break-all;color:#fff;opacity:.95}
+.copy-row small{display:block;color:rgba(255,255,255,.75);font-size:.78rem;margin-bottom:.4rem}
+
+/* Footer */
+.site-footer{background:#191733;color:#c9c6e2;padding:3rem 0 1.6rem;margin-top:clamp(2rem,5vw,3.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a:hover{color:#fff}
+.footer-links{display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1d1c2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;z-index:80;
+  box-shadow:0 10px 24px rgba(91,78,230,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .phone{max-width:420px;margin-inline:auto;transform:none}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(44,37,102,.10);
+    padding:.6rem 4vw 1rem;gap:.2rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;font-size:1rem}
+  .nav-toggle{display:grid;place-items:center}
+  .nav-wrap{position:relative}
+  .hero-actions .btn{flex:1 1 100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="抖漫app官方网站首页">
+      <span class="logo-mark" aria-hidden="true">抖漫</span>
+      <span>抖漫app<span>官方网站</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#features">核心体验</a>
+      <a href="#works">热门内容</a>
+      <a href="#guide">上手指南</a>
+      <a href="#download">官方下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">抖漫app官方网站 · 官方直达入口</span>
+        <h1 id="hero-title">抖漫app，把短剧与竖屏漫画装进口袋</h1>
+        <p class="lead">在抖漫app，每一次上下滑动都可能是新剧集的开篇。这里聚合了都市逆袭、青春校园、悬疑推理与奇幻冒险等热门竖屏内容，支持一键追更、离线缓存、超清播放与夜间护眼模式，让你在通勤路上、午休间隙或睡前时光随时进入故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取官方下载入口</a>
+          <a class="btn btn-ghost" href="#works">先逛逛热播内容</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>1200+</strong>在更短剧与漫画</div>
+          <div><strong>4.8</strong>综合用户评分</div>
+          <div><strong>9:16</strong>竖屏原生适配</div>
+        </div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="phone-screen">
+          <div class="phone-top"><b>抖漫app</b><span>今日更新 36 部</span></div>
+          <div class="phone-list">
+            <div class="phone-row">
+              <img src="https://picsum.photos/seed/douman1/160/210" alt="都市逆袭短剧《归来的第九号总裁》剧照">
+              <div><h4>归来的第九号总裁</h4><span>都市逆袭 · 更新至62集</span></div>
+            </div>
+            <div class="phone-row">
+              <img src="https://picsum.photos/seed/douman2/160/210" alt="校园漫画《十七岁的夏天很烫》封面">
+              <div><h4>十七岁的夏天很烫</h4><span>青春校园 · 漫画连载</span></div>
+            </div>
+            <div class="phone-row">
+              <img src="https://picsum.photos/seed/douman3/160/210" alt="悬疑短剧《凌晨三点的便利店》剧照">
+              <div><h4>凌晨三点的便利店</h4><span>悬疑推理 · 更新至38集</span></div>
+            </div>
+            <div class="phone-row">
+              <img src="https://picsum.photos/seed/douman4/160/210" alt="奇幻漫画《云上摆渡人》封面">
+              <div><h4>云上摆渡人</h4><span>奇幻冒险 · 每周三更</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Experience</span>
+        <h2 id="features-title">抖漫app的六项核心体验</h2>
+        <p>我们围绕“少操作、快进入、看得舒服”设计抖漫app的每一个细节，让内容本身成为唯一的主角。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◔</div>
+          <h3>竖屏原生播放</h3>
+          <p>所有短剧与漫画均以 9:16 比例制作，无需横竖切换，单手握持即可完成播放、暂停与选集。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">↓</div>
+          <h3>离线缓存追更</h3>
+          <p>支持整季批量缓存与断点续传，缓存内容可在无网络环境下播放，地铁与航班场景同样流畅。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">☾</div>
+          <h3>夜间护眼模式</h3>
+          <p>自动识别环境光并调节亮度曲线，降低蓝光比例；漫画阅读模式还提供翻页与滚动双选择。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">↻</div>
+          <h3>智能追更提醒</h3>
+          <p>订阅剧集或漫画后，更新第一时间推送提醒，不再错过每日固定更新的高能章节。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>个性化推荐</h3>
+          <p>基于观看时长与收藏偏好生成内容流，越用越懂你的口味，也有随机发现的小惊喜。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⛨</div>
+          <h3>账号与安全</h3>
+          <p>支持手机号与第三方快捷登录，设备管理可一键下线异常登录，观看记录云端同步不掉档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Trending Now</span>
+        <h2 id="works-title">抖漫app热播内容与精选推荐</h2>
+        <p>以下栏目按题材分类展示当前人气较高的短剧与竖屏漫画，可使用标签筛选或关键词搜索快速定位想看的作品。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="内容题材筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-filter="校园" aria-pressed="false">校园</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+        </div>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索剧名或题材…" aria-label="搜索作品">
+          <button class="btn btn-ghost" id="clearSearch" type="button">重置</button>
+        </div>
+      </div>
+      <div class="cards" id="workCards">
+        <article class="card" data-tags="都市">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman11/640/400" alt="都市逆袭短剧《归来的第九号总裁》海报"><span class="badge">都市 · 62集</span></div>
+          <div class="card-body">
+            <h3>归来的第九号总裁</h3>
+            <p>隐瞒身份重启人生的男主角，在旧城改造风波中一步步揭开家族旧案，反转密集且节奏利落。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">328</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="校园">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman12/640/400" alt="校园漫画《十七岁的夏天很烫》封面插画"><span class="badge">校园 · 连载中</span></div>
+          <div class="card-body">
+            <h3>十七岁的夏天很烫</h3>
+            <p>转学生的第一天就撞上校队队长，两人的误会从一场暴雨开始，也在一场暴雨里慢慢化解。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">245</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="悬疑">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman13/640/400" alt="悬疑短剧《凌晨三点的便利店》海报"><span class="badge">悬疑 · 38集</span></div>
+          <div class="card-body">
+            <h3>凌晨三点的便利店</h3>
+            <p>深夜班的收银员总能遇到奇怪的客人，每一张购物小票背后都藏着一段没有说完的故事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">412</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="奇幻">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman14/640/400" alt="奇幻漫画《云上摆渡人》场景插画"><span class="badge">奇幻 · 每周三更</span></div>
+          <div class="card-body">
+            <h3>云上摆渡人</h3>
+            <p>少年意外继承了云层之上的渡船，载客穿越不同的天境维度，也由此寻找失踪的姐妹。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">189</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="治愈">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman15/640/400" alt="治愈漫画《檐下有三只猫》生活场景插画"><span class="badge">治愈 · 漫画</span></div>
+          <div class="card-body">
+            <h3>檐下有三只猫</h3>
+            <p>老街旧屋的三只猫和一个不善言辞的修鞋匠，用一整个四季讲述慢下来的生活方式。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">276</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="都市">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman16/640/400" alt="都市职场短剧《第五层天台》剧照"><span class="badge">都市 · 54集</span></div>
+          <div class="card-body">
+            <h3>第五层天台</h3>
+            <p>四位职场新人在公司顶楼天台交换秘密，也交换彼此的勇气，一部关于成长与选择的都市短剧。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">301</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="悬疑 校园">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman17/640/400" alt="校园悬疑漫画《借阅卡上的第七个人》封面"><span class="badge">悬疑 · 漫画</span></div>
+          <div class="card-body">
+            <h3>借阅卡上的第七个人</h3>
+            <p>图书馆闭馆后，借阅记录上多出一个不存在的名字，女生决定顺着这条线索查下去。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">233</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="奇幻 治愈">
+          <div class="card-media"><img src="https://picsum.photos/seed/douman18/640/400" alt="奇幻治愈漫画《收集黄昏的人》插画"><span class="badge">奇幻 · 连载中</span></div>
+          <div class="card-body">
+            <h3>收集黄昏的人</h3>
+            <p>他把城市里被遗忘的黄昏装进玻璃罐，卖给需要勇气的人。温柔画风包裹着奇幻设定。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">158</span></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="empty" hidden>没有找到匹配的作品，换个关键词或清除筛选条件试试。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="guide-title">四步完成抖漫app上手指南</h2>
+        <p>无论你是第一次接触短剧漫画，还是已经习惯碎片化观看，按下面的步骤都能在几分钟内熟悉抖漫app。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>找到官方入口</h3>
+          <p>在抖漫app官方网站获取下载说明，按设备类型选择对应安装方式，避免从来源不明的第三方渠道下载。</p>
+        </div>
+        <div class="step">
+          <h3>注册并同步记录</h3>
+          <p>使用手机号或第三方账号快捷登录，观看进度、收藏清单与缓存列表会自动同步到云端。</p>
+        </div>
+        <div class="step">
+          <h3>挑一部开始追</h3>
+          <p>在首页内容流里选择感兴趣的题材，点开即可播放；长按卡片可加入收藏夹方便日后查看。</p>
+        </div>
+        <div class="step">
+          <h3>开启追更与缓存</h3>
+          <p>在剧集详情页订阅更新提醒，通勤前批量缓存，进入无网络环境也能不间断地看完一整段剧情。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="content-title">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://picsum.photos/seed/douman21/900/620" alt="抖漫app内容运营团队在审看短剧分镜与漫画分格">
+      </div>
+      <div>
+        <span class="eyebrow">Content &amp; Quality</span>
+        <h2 id="content-title">内容策划与制作标准</h2>
+        <p>抖漫app的每一部短剧与漫画都经过选题评估、分镜打磨与画面审看三重流程。我们更关注前三十秒的信息密度和每一话结尾的钩子，让短时长也能承载完整叙事。</p>
+        <ul class="check-list">
+          <li>竖屏构图优先，人物面部与字幕区域预留安全边距。</li>
+          <li>漫画采用逐格加载与清晰度自适应，弱网环境下优先保证文字可读。</li>
+          <li>题材标签体系统一，方便用户按心情与时长快速筛选。</li>
+          <li>更新排期透明公开，订阅后可在“我的追更”中查看最新进度。</li>
+          <li>持续收集用户反馈，对节奏拖沓或画面压缩的内容及时优化。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="download-title">从抖漫app官方网站获取下载方式</h2>
+          <p>根据设备系统选择对应的安装说明，安装完成后打开抖漫app即可开始追更。若在安装过程中遇到问题，可先查看下方常见问题，或通过官方邮箱反馈。</p>
+          <div class="cta-actions">
+            <a class="btn btn-ghost" href="#faq">查看安装常见问题</a>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制官网链接</button>
+          </div>
+        </div>
+        <div class="copy-row">
+          <small>官方网站地址</small>
+          <code id="siteUrl">https://www.douman-app.example/</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于抖漫app的常见问题</h2>
+        <p>这里整理了用户下载、使用与账号相关的典型疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>抖漫app官方网站的下载入口在哪里？</summary>
+          <p>官方下载说明统一发布在抖漫app官方网站，进入“官方下载”区块后按你的设备系统选择对应方式即可。请勿轻信来源不明的二维码或第三方安装包。</p>
+        </details>
+        <details>
+          <summary>抖漫app支持哪些设备与系统版本？</summary>
+          <p>抖漫app面向主流智能手机设备优化，建议使用近三年发布的机型与较新的系统版本，以获得更稳定的解码性能与更流畅的漫画滑动体验。</p>
+        </details>
+        <details>
+          <summary>观看记录和收藏会丢失吗？</summary>
+          <p>登录账号后，观看进度、收藏清单与缓存列表会同步至云端。更换设备时使用同一账号登录即可恢复，无需重新搜索剧集。</p>
+        </details>
+        <details>
+          <summary>离线缓存有时间限制吗？</summary>
+          <p>已缓存内容可在有效期内反复播放，具体有效期以剧集详情页标注为准。缓存文件会随播放记录自动清理，建议定期整理存储空间。</p>
+        </details>
+        <details>
+          <summary>发现内容问题或画面异常如何反馈？</summary>
+          <p>可在剧集详情页提交反馈，或通过官方网站公布的联系邮箱说明具体情况，包括作品名称、集数与设备型号，我们会尽快核实处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>抖漫app官方网站</h3>
+        <p style="font-size:.9rem;color:#a9a5c8;margin:.4rem 0 0">抖漫app专注于竖屏短剧与竖屏漫画的观看体验，让好内容在碎片时间里被完整地看见。本站为抖漫app官方信息发布页面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <div class="footer-links">
+          <a href="#features">核心体验</a>
+          <a href="#works">热门内容</a>
+          <a href="#guide">上手指南</a>
+          <a href="#download">官方下载</a>
+        </div>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <div class="footer-links">
+          <a href="#works">都市逆袭短剧</a>
+          <a href="#works">青春校园漫画</a>
+          <a href="#works">悬疑推理剧集</a>
+          <a href="#works">奇幻治愈作品</a>
+        </div>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <div class="footer-links">
+          <a href="#faq">常见问题</a>
+          <a href="#download">下载说明</a>
+          <a href="mailto:support@douman-app.example">support@douman-app.example</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖漫app官方网站 · 保留所有权利</span>
+      <span>官方信息发布 · 理性观看 · 注意休息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖漫app官方网站",
+  "alternateName": "抖漫app",
+  "url": "https://www.douman-app.example/",
+  "description": "抖漫app官方网站，提供短剧漫画在线观看与官方下载入口，支持追更、离线缓存与高清播放。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "抖漫app",
+    "url": "https://www.douman-app.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douman-app.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workCards .card'));
+  var searchInput = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var cur = parseInt(num.textContent, 10);
+      num.textContent = liked ? cur + 1 : cur - 1;
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = document.getElementById('siteUrl').textContent.trim();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('官网链接已复制'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('官网链接已复制'); }catch(e){ showToast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
